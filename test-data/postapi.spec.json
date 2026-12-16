@@ -1,0 +1,11 @@
+{
+    "firstname": "akil",
+    "lastname": "an",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-11-14",
+        "checkout": "2026-11-20"
+    },
+    "additionalneeds": "lunch"
+}
